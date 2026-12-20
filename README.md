@@ -2,9 +2,13 @@
 Coursework in CS255 at SNHU
 Portfolio Artifacts
 
+
 # Project Reflection
 
 **Project Summary**
+
+[DriverPass_Business_Requirements.docx](https://github.com/user-attachments/files/36602742/DriverPass_Business_Requirements.docx)
+[DriverPass_System_Design_Completed_Template.docx](https://github.com/user-attachments/files/36602744/DriverPass_System_Design_Completed_Template.docx)
 
 The client for this project was DriverPass, a company that wanted to help students prepare for their DMV driving exams. DriverPass needed a web-based system where students could register, select a training package, schedule driving lessons, access online classes, and take practice tests based on their selected package. The system also needed to help employees manage reservations, drivers, vehicles, student progress, user accounts, and business reports.
 
